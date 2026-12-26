@@ -1,0 +1,17 @@
+name: Suggest something
+description: An idea to make the skill better
+title: "Idea: "
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Leave out names, messages and other private details. Neural Twiin decides what changes.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help you?
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you handle it today?

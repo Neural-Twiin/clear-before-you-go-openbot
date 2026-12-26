@@ -1,0 +1,38 @@
+name: Report a problem
+description: Something did not work as described
+title: "Problem: "
+body:
+  - type: markdown
+    attributes:
+      value: This page is public. Leave out names, messages, account details and passwords.
+  - type: input
+    id: product
+    attributes:
+      label: Which AI product and version?
+      placeholder: "For example: the web app, the desktop app or the command line"
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What did you ask, and what happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: dropdown
+    id: moment
+    attributes:
+      label: When did it happen?
+      options:
+        - Installation
+        - Setup
+        - Weekly check
+        - Before a vacation
+        - Back from a vacation
+        - Month end
+        - Something else
+    validations:
+      required: true
